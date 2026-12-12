@@ -1,0 +1,9 @@
+*.test
+*.out
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+._*
+/tmp/
+example/main
